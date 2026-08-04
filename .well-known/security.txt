@@ -1,0 +1,6 @@
+# Security.txt for chabatrading.com
+Contact: mailto:contact@chabatrading.com
+Contact: mailto:support@chabatrading.com
+Expires: 2027-12-31T23:59:59z
+Preferred-Languages: en
+Canonical: https://chabatrading.com/.well-known/security.txt

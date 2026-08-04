@@ -1,0 +1,17 @@
+/* TEAM */
+Chabatrading Research Team
+University of Stirling Innovation Park, UK
+Contact: contact@chabatrading.com
+Support: support@chabatrading.com
+
+/* SITE */
+Last update: 2026/01/01
+Standards: HTML5, CSS3, ES2022
+Components: Custom cyber/futuristic design system
+Performance: Optimised for fast loading
+Accessibility: WCAG 2.1 AA compliant where possible
+
+/* THANKS */
+Plausible Analytics (privacy-first)
+Open Source Community
+Our Users

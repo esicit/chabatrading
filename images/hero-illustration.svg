@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+    <defs>
+        <linearGradient id="heroGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#0066ff" stop-opacity="0.4"/>
+        </linearGradient>
+        <linearGradient id="heroGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#a855f7" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#ff00aa" stop-opacity="0.4"/>
+        </linearGradient>
+        <linearGradient id="heroGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00ff88" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.3"/>
+        </linearGradient>
+        <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="heroBlur">
+            <feGaussianBlur stdDeviation="3"/>
+        </filter>
+    </defs>
+
+    <!-- Background glow -->
+    <circle cx="400" cy="300" r="280" fill="url(#heroGlow)"/>
+
+    <!-- Outer hexagonal frame -->
+    <g transform="translate(400, 300)">
+        <!-- Outer ring -->
+        <circle cx="0" cy="0" r="240" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.2" fill="none"/>
+        <circle cx="0" cy="0" r="200" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.3" fill="none"/>
+        <circle cx="0" cy="0" r="160" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.5" fill="none"/>
+        <circle cx="0" cy="0" r="120" stroke="#a855f7" stroke-width="1.5" stroke-opacity="0.4" fill="none"/>
+
+        <!-- Connection nodes -->
+        <circle cx="0" cy="-240" r="6" fill="#00ff88"/>
+        <circle cx="207.85" cy="-120" r="5" fill="#00f0ff"/>
+        <circle cx="207.85" cy="120" r="5" fill="#00f0ff"/>
+        <circle cx="0" cy="240" r="6" fill="#00ff88"/>
+        <circle cx="-207.85" cy="120" r="5" fill="#00f0ff"/>
+        <circle cx="-207.85" cy="-120" r="5" fill="#00f0ff"/>
+
+        <!-- Connection lines -->
+        <line x1="0" y1="-240" x2="0" y2="-160" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+        <line x1="207.85" y1="-120" x2="160" y2="-92.38" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+        <line x1="207.85" y1="120" x2="160" y2="92.38" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+        <line x1="0" y1="240" x2="0" y2="160" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+        <line x1="-207.85" y1="120" x2="-160" y2="92.38" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+        <line x1="-207.85" y1="-120" x2="-160" y2="-92.38" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+
+        <!-- Inner geometric pattern -->
+        <polygon points="0,-160 138.56,-80 138.56,80 0,160 -138.56,80 -138.56,-80"
+                 stroke="url(#heroGrad1)" stroke-width="1.5" fill="none" opacity="0.7"/>
+
+        <polygon points="0,-80 69.28,-40 69.28,40 0,80 -69.28,40 -69.28,-40"
+                 stroke="url(#heroGrad2)" stroke-width="1.5" fill="rgba(168, 85, 247, 0.05)" opacity="0.8"/>
+
+        <!-- Center diamond -->
+        <path d="M0,-40 L34.64,0 L0,40 L-34.64,0 Z"
+              fill="url(#heroGrad1)" opacity="0.8"/>
+
+        <!-- Center node -->
+        <circle cx="0" cy="0" r="8" fill="#0a1020" stroke="#00f0ff" stroke-width="2"/>
+        <circle cx="0" cy="0" r="4" fill="#00f0ff"/>
+
+        <!-- Orbiting dots -->
+        <circle cx="0" cy="-120" r="3" fill="#00f0ff" filter="url(#heroBlur)">
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="120" cy="0" r="3" fill="#a855f7" filter="url(#heroBlur)">
+            <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="15s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="-120" cy="0" r="3" fill="#00ff88" filter="url(#heroBlur)">
+            <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="25s" repeatCount="indefinite"/>
+        </circle>
+    </g>
+
+    <!-- Floating particles -->
+    <circle cx="100" cy="100" r="2" fill="#00f0ff" opacity="0.6"/>
+    <circle cx="700" cy="150" r="3" fill="#a855f7" opacity="0.5"/>
+    <circle cx="650" cy="450" r="2" fill="#00ff88" opacity="0.6"/>
+    <circle cx="150" cy="500" r="2" fill="#00f0ff" opacity="0.5"/>
+    <circle cx="80" cy="300" r="1.5" fill="#a855f7" opacity="0.6"/>
+
+    <!-- Decorative grid lines -->
+    <line x1="0" y1="300" x2="800" y2="300" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.1"/>
+    <line x1="400" y1="0" x2="400" y2="600" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.1"/>
+</svg>

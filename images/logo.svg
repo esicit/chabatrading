@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <defs>
+        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00f0ff"/>
+            <stop offset="50%" stop-color="#0066ff"/>
+            <stop offset="100%" stop-color="#a855f7"/>
+        </linearGradient>
+        <linearGradient id="logoAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00f0ff"/>
+            <stop offset="100%" stop-color="#00ff88"/>
+        </linearGradient>
+        <filter id="glow">
+            <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+            <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+
+    <!-- Outer hexagon -->
+    <path d="M32 4 L56 18 L56 46 L32 60 L8 46 L8 18 Z"
+          stroke="url(#logoGradient)" stroke-width="2" fill="none" filter="url(#glow)"/>
+
+    <!-- Inner hexagon -->
+    <path d="M32 14 L46 22 L46 42 L32 50 L18 42 L18 22 Z"
+          stroke="url(#logoAccent)" stroke-width="1.5" fill="rgba(0, 240, 255, 0.05)"/>
+
+    <!-- Center diamond/circuit pattern -->
+    <path d="M32 22 L40 32 L32 42 L24 32 Z"
+          fill="url(#logoGradient)" opacity="0.9"/>
+
+    <!-- Center node -->
+    <circle cx="32" cy="32" r="3" fill="#0a1020" stroke="#00f0ff" stroke-width="1"/>
+
+    <!-- Corner nodes -->
+    <circle cx="32" cy="22" r="1.5" fill="#00ff88"/>
+    <circle cx="32" cy="42" r="1.5" fill="#00ff88"/>
+
+    <!-- Connection lines from corners to center -->
+    <line x1="32" y1="22" x2="32" y2="29" stroke="#00f0ff" stroke-width="0.8" opacity="0.6"/>
+    <line x1="32" y1="42" x2="32" y2="35" stroke="#00f0ff" stroke-width="0.8" opacity="0.6"/>
+
+    <!-- Side connection points -->
+    <circle cx="46" cy="32" r="1" fill="#00f0ff" opacity="0.7"/>
+    <circle cx="18" cy="32" r="1" fill="#00f0ff" opacity="0.7"/>
+
+    <!-- Decorative scan lines -->
+    <line x1="14" y1="32" x2="20" y2="32" stroke="#00f0ff" stroke-width="0.5" opacity="0.4"/>
+    <line x1="44" y1="32" x2="50" y2="32" stroke="#00f0ff" stroke-width="0.5" opacity="0.4"/>
+</svg>
